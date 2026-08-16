@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: 248 247 246;
+    --color-surface: 255 255 255;
+    --color-surface-2: 244 242 240;
+    --color-text-primary: 18 18 21;
+    --color-text-muted: 100 100 110;
+    --color-border: 230 228 225;
+  }
+
+  .dark {
+    --color-bg: 8 8 10;
+    --color-surface: 18 18 22;
+    --color-surface-2: 28 28 34;
+    --color-text-primary: 245 245 250;
+    --color-text-muted: 130 130 140;
+    --color-border: 35 35 42;
+  }
+
+  html {
+    direction: rtl;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-bg text-text-primary font-sans font-semibold antialiased;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  h1 {
+    @apply text-4xl md:text-6xl lg:text-7xl;
+  }
+  h2 {
+    @apply text-3xl md:text-4xl;
+  }
+  h3 {
+    @apply text-xl md:text-2xl;
+  }
+  h4,
+  h5,
+  h6 {
+    @apply text-lg md:text-xl;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-extrabold;
+    line-height: 1.25;
+  }
+
+  .ltr-content {
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+
+  /* Custom Selection Color */
+  ::selection {
+    background-color: rgba(255, 122, 26, 0.3);
+    color: rgb(var(--color-text-primary));
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-surface-2 rounded-full border-2 border-transparent bg-clip-padding;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-text-muted/50;
+  }
+}
+
+/* Fixed: Restrict transitions to interactive elements only to fix input lag */
+a,
+button,
+input,
+textarea,
+select,
+div,
+header,
+footer,
+aside,
+nav,
+span {
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    fill 0.3s ease,
+    stroke 0.3s ease;
+}
+
+@layer components {
+  .btn-primary {
+    @apply relative overflow-hidden bg-accent text-white font-bold py-4 px-8 rounded-2xl transition-all duration-300 active:scale-95 text-center cursor-pointer;
+    @apply hover:shadow-glow hover:-translate-y-0.5;
+    box-shadow: 0 10px 20px -5px rgba(255, 122, 26, 0.4);
+  }
+  .btn-primary::after {
+    content: '';
+    @apply absolute top-0 -left-full w-full h-full;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.4),
+      transparent
+    );
+    transform: skewX(-25deg);
+    transition: 0.7s;
+  }
+  .btn-primary:hover::after {
+    left: 120%;
+  }
+
+  .btn-secondary {
+    @apply bg-surface-2 text-text-primary font-bold py-4 px-8 rounded-2xl transition-all duration-300 hover:bg-border active:scale-95 text-center cursor-pointer border border-border;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-border bg-surface text-text-muted font-bold text-sm hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all duration-200 cursor-pointer;
+  }
+
+  .card {
+    @apply bg-surface border border-border rounded-3xl p-6 md:p-8 transition-all duration-500;
+    box-shadow:
+      0 4px 6px -1px rgba(0, 0, 0, 0.02),
+      0 12px 40px -12px rgba(0, 0, 0, 0.08);
+  }
+  .dark .card {
+    box-shadow:
+      0 4px 6px -1px rgba(0, 0, 0, 0.2),
+      0 12px 40px -12px rgba(0, 0, 0, 0.6);
+  }
+  .card-hover {
+    @apply hover:shadow-[0_20px_50px_-12px_rgba(0,0,0,0.15)] hover:-translate-y-2 hover:border-accent/40;
+  }
+  .dark .card-hover {
+    @apply hover:shadow-[0_20px_50px_-12px_rgba(0,0,0,0.8)] hover:-translate-y-2 hover:border-accent/40;
+  }
+
+  .input-field {
+    @apply w-full bg-bg border border-border rounded-2xl p-4 focus:border-accent focus:ring-4 focus:ring-accent/10 outline-none transition-all text-text-primary placeholder:text-text-muted/70 font-semibold text-base;
+    min-width: 0;
+  }
+  .page-padding {
+    @apply p-4 md:p-8 lg:p-10;
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Enhanced Dual Engineering Grid Background Pattern */
+.bg-grid {
+  background-image:
+    linear-gradient(
+      to right,
+      rgb(var(--color-border) / 0.4) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgb(var(--color-border) / 0.4) 1px,
+      transparent 1px
+    );
+  background-size: 60px 60px;
+}
+.dark .bg-grid {
+  background-image:
+    linear-gradient(
+      to right,
+      rgb(var(--color-border) / 0.15) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgb(var(--color-border) / 0.15) 1px,
+      transparent 1px
+    );
+}

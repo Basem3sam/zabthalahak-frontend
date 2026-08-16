@@ -1,0 +1,41 @@
+[
+  {
+    "id": "p1",
+    "name": "حامل مفاتيح هندسي",
+    "price": 150,
+    "sku": "ZB-KEY-001",
+    "fulfillmentType": "MADE_TO_ORDER",
+    "category": "إكسسوارات",
+    "stock": 0,
+    "tags": ["مفاتيح", "ديكور"],
+    "description": "حامل مفاتيح بتصميم ميكانيكي دقيق.",
+    "images": [],
+    "featured": true
+  },
+  {
+    "id": "p2",
+    "name": "نموذج ديكور برج",
+    "price": 350,
+    "sku": "ZB-DEC-002",
+    "fulfillmentType": "READY_MADE",
+    "category": "ديكور",
+    "stock": 4,
+    "tags": ["هندسة"],
+    "description": "نموذج ديكور دقيق لبرج هندسي.",
+    "images": [],
+    "featured": true
+  },
+  {
+    "id": "p3",
+    "name": "منظم أدوات مكتبي",
+    "price": 200,
+    "sku": "ZB-ORG-003",
+    "fulfillmentType": "READY_MADE",
+    "category": "منظمات",
+    "stock": 2,
+    "tags": ["مكتبي"],
+    "description": "منظم لترتيب الأدوات المكتبية.",
+    "images": [],
+    "featured": false
+  }
+]

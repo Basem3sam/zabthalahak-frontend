@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ZB-1024",
+    "customer": { "name": "أحمد محمد", "phone": "01012345678" },
+    "date": "2023-10-25",
+    "items": [
+      {
+        "name": "حامل مفاتيح هندسي",
+        "sku": "ZB-KEY-001",
+        "price": 150,
+        "qty": 2
+      }
+    ],
+    "total": 300,
+    "orderStatus": "PENDING_CONFIRMATION",
+    "paymentStatus": "PENDING"
+  },
+  {
+    "id": "ZB-1025",
+    "customer": { "name": "سارة علي", "phone": "01112345678" },
+    "date": "2023-10-26",
+    "items": [
+      { "name": "نموذج ديكور برج", "sku": "ZB-DEC-002", "price": 350, "qty": 1 }
+    ],
+    "total": 350,
+    "orderStatus": "PROCESSING",
+    "paymentStatus": "PAID"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "PRN-001",
+    "name": "طابعة ظبطهالك برو V1",
+    "price": 12000,
+    "purchaseMode": "INQUIRY",
+    "leadTime": "14 يوم عمل",
+    "images": ["https://via.placeholder.com/150"],
+    "specs": {
+      "buildVolume": "300x300x400mm",
+      "technology": "FDM",
+      "materials": "PLA, ABS, PETG, TPU",
+      "nozzle": "0.4mm (Standard)",
+      "heatedBed": "نعم، حتى 110°C",
+      "maxTemp": "260°C",
+      "firmware": "Klipper",
+      "electronics": "32-bit Mainboard",
+      "warranty": "6 أشهر"
+    },
+    "description": "طابعة مصممة ومبنية يدوياً لتحقيق أعلى دقة وثبات. مثالية للمحترفين."
+  },
+  {
+    "id": "PRN-002",
+    "name": "طابعة ظبطهالك ميني",
+    "price": 6500,
+    "purchaseMode": "DIRECT",
+    "leadTime": "متوفر للشحن الفوري",
+    "images": ["https://via.placeholder.com/150"],
+    "specs": {
+      "buildVolume": "180x180x180mm",
+      "technology": "FDM",
+      "materials": "PLA, PETG",
+      "nozzle": "0.4mm",
+      "heatedBed": "نعم، حتى 100°C",
+      "maxTemp": "250°C",
+      "firmware": "Marlin",
+      "electronics": "8-bit Mainboard",
+      "warranty": "3 أشهر"
+    },
+    "description": "خيار اقتصادي وممتاز للمبتدئين، خفيفة الوزن وسهلة التشغيل."
+  }
+]

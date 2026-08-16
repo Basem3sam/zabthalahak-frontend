@@ -1,0 +1,20 @@
+[
+  {
+    "id": "USR-001",
+    "name": "أحمد محمد",
+    "phone": "01012345678",
+    "email": "ahmed@example.com",
+    "joinDate": "2023-09-15",
+    "ordersCount": 2,
+    "requestsCount": 1
+  },
+  {
+    "id": "USR-002",
+    "name": "سارة علي",
+    "phone": "01112345678",
+    "email": "sara@example.com",
+    "joinDate": "2023-10-01",
+    "ordersCount": 1,
+    "requestsCount": 0
+  }
+]

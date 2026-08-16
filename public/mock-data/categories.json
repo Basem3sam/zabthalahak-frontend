@@ -1,0 +1,5 @@
+[
+  { "id": "cat-1", "name": "إكسسوارات", "productCount": 1 },
+  { "id": "cat-2", "name": "ديكور", "productCount": 1 },
+  { "id": "cat-3", "name": "منظمات", "productCount": 1 }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "CR-201",
+    "customer": { "name": "نورة محمود", "phone": "01212345678" },
+    "title": "قطعة ديكور مخصصة",
+    "description": "أحتاج قطعة بطابع ريفي لتنسيق الحديقة، الأبعاد 20x20 سم.",
+    "quantity": 5,
+    "material": "PETG",
+    "date": "2023-10-24",
+    "status": "UNDER_REVIEW",
+    "quoteAmount": 0,
+    "quoteNotes": ""
+  },
+  {
+    "id": "CR-202",
+    "customer": { "name": "فهد العلي", "phone": "01312345678" },
+    "title": "غطاء محرك دراجة نارية",
+    "description": "غطاء لحماية المحرك من الطين، مقاوم للكسر.",
+    "quantity": 1,
+    "material": "ABS",
+    "date": "2023-10-25",
+    "status": "QUOTED",
+    "quoteAmount": 450,
+    "quoteNotes": "السعر يشمل التصميم والطباعة بمادة ABS المقواة."
+  }
+]

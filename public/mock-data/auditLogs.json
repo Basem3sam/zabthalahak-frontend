@@ -1,0 +1,20 @@
+[
+  {
+    "id": "log-1",
+    "actor": "لؤي رائد",
+    "action": "تغيير حالة الطلب",
+    "entity": "Order",
+    "entityId": "ZB-1024",
+    "timestamp": "2023-10-25 10:00",
+    "details": "تم التغيير من PENDING_CONFIRMATION إلى CONFIRMED"
+  },
+  {
+    "id": "log-2",
+    "actor": "لؤي رائد",
+    "action": "تغيير حالة الدفع",
+    "entity": "Order",
+    "entityId": "ZB-1025",
+    "timestamp": "2023-10-26 14:30",
+    "details": "تم التغيير من PENDING إلى PAID"
+  }
+]
